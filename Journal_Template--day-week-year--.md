@@ -1,5 +1,5 @@
 ## What were three things you learned or practiced this week?
-
+learned a lot about Git
 
 ## What are two things you really enjoyed?
 
